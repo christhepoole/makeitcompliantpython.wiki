@@ -20,8 +20,8 @@
 |Preconditions||
 |Success Guarantee||
 |Main Success Scenario|1. User clicks compare one file <br/>2.  Data is displayed|
-|Extensions (Alternate Scenario)|3a. User does not fill the password requirements<br/>1. The system will let the user know if they have filled the requirements yet by changing the requirements to green.<br/> a. 15 characters<br/> b. One upper case<br/> c. One lower<br/> d. Number<br/> e. Special Character<br/> 2. Repeat step 3<br/>|
-|Special Requirements|1. User enters a valid password that fulfills password requirements shown on screen|
+|Extensions (Alternate Scenario)|1. a. User backs out and ends program|
+|Special Requirements||
 
 | Use Case Name  |Compare two files to each other |
 | ------------- | ------------- |
@@ -32,5 +32,5 @@
 |Preconditions||
 |Success Guarantee||
 |Main Success Scenario|1. User clicks compare 2 files <br/>2.  Data is displayed|
-|Extensions (Alternate Scenario)|3a. User does not fill the password requirements<br/>1. The system will let the user know if they have filled the requirements yet by changing the requirements to green.<br/> a. 15 characters<br/> b. One upper case<br/> c. One lower<br/> d. Number<br/> e. Special Character<br/> 2. Repeat step 3<br/>|
-|Special Requirements|1. User enters a valid password that fulfills password requirements shown on screen|
+|Extensions (Alternate Scenario)|1. a. User backs out and ends program|
+|Special Requirements||
