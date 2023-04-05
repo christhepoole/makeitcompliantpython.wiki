@@ -17,8 +17,8 @@
 |Level|user-level|
 |Primary Actor|User|
 |Stakeholders and Interests|User: wants to be able to see the information in an easy to use way<br/>- Client: wants the program to display the correct information in a pleasing manner <br/>- Developer:wants the program to display the correct information in a pleasing manner|
-|Preconditions||
-|Success Guarantee||
+|Preconditions|The user navigated to the upload page and uploaded one file.|
+|Success Guarantee|The names and similarities of the files in the database compared to the one file appears for the user to see.|
 |Main Success Scenario|1. User clicks compare one file <br/>2.  Data is displayed|
 |Extensions (Alternate Scenario)|1. a. User backs out and ends program|
 |Special Requirements||
@@ -29,8 +29,8 @@
 |Level|user-level|
 |Primary Actor|User|
 |Stakeholders and Interests|- User: wants to be able to see the information in an easy to use way<br/>- Client: wants the program to display the correct information in a pleasing manner <br/>- Developer:wants the program to display the correct information in a pleasing manner|
-|Preconditions||
-|Success Guarantee||
+|Preconditions|The user navigated to the upload page and has uploaded two files.|
+|Success Guarantee|The similarity of the two files is displayed for the user to see.|
 |Main Success Scenario|1. User clicks compare 2 files <br/>2.  Data is displayed|
 |Extensions (Alternate Scenario)|1. a. User backs out and ends program|
 |Special Requirements||
