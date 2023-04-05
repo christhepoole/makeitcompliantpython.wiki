@@ -4,8 +4,7 @@
 | Scope  | Make it Compliant  |
 |Level|user-level|
 |Primary Actor|User|
-|Stakeholders and Interests|"- User: wants to be able to see the information in an easy to use way<br/>- Client: wants the program to display the correct information in a pleasing manner
- <br/>- Developer: wants the program to display the correct information in a pleasing manner"|
+|Stakeholders and Interests|"- User: wants to be able to see the information in an easy to use way<br/>- Client: wants the program to display the correct information in a pleasing manner<br/>- Developer: wants the program to display the correct information in a pleasing manner"|
 |Preconditions|The user navigated to the upload page.|
 |Success Guarantee|The file name appears in the correct uploaded files spot.|
 |Main Success Scenario|"1. User clicks on “Choose File” <br/>2.  User chooses file out of their PC""<br/>3. User clicks upload file<br/>|
