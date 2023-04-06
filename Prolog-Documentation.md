@@ -102,7 +102,7 @@ The following is some documentation for the file allLicenseFacts.pl and for the 
 | same_license_library               | Any modifications of the licensed code must be distributed under the same license. With some licenses, a similar license is acceptable, or may not apply for software that uses the licensed software as a library |
 | document_changes                   | You must document any changes you make to the licensed software                                                                                                                                                    |
 
-# Limitations
+## Limitations
 | Limitation    | Meaning                                                                 |
 |---------------|-------------------------------------------------------------------------|
 | liability     | The license includes a limitation of liability                          |
